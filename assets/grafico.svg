@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 500" role="img" aria-label="Vision symptom urgency ladder">
+<rect width="880" height="500" fill="#140d02"/><text x="40" y="48" font-family="monospace" font-size="24" font-weight="700" fill="#fff3d6">ARA 1136 — Vision urgency ladder</text>
+<text x="812" y="96" text-anchor="middle" font-family="monospace" font-size="44" font-weight="700" fill="#f5b301" opacity="0.35">E</text>
+<text x="812" y="148" text-anchor="middle" font-family="monospace" font-size="37" font-weight="700" fill="#f5b301" opacity="0.35">F P</text>
+<text x="812" y="200" text-anchor="middle" font-family="monospace" font-size="30" font-weight="700" fill="#f5b301" opacity="0.35">T O Z</text>
+<text x="812" y="252" text-anchor="middle" font-family="monospace" font-size="23" font-weight="700" fill="#f5b301" opacity="0.35">L P E D</text>
+<text x="812" y="304" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#f5b301" opacity="0.35">P E C F D</text>
+<text x="40" y="108" font-family="monospace" font-size="16" fill="#f7e3b0">sudden loss</text><rect x="250" y="84" width="420.0" height="36" rx="10" fill="#ef4444"/><text x="682.0" y="108" font-family="monospace" font-size="15" font-weight="700" fill="#ffffff">emergency</text>
+<text x="40" y="172" font-family="monospace" font-size="16" fill="#f7e3b0">curtain / shadow</text><rect x="250" y="148" width="420.0" height="36" rx="10" fill="#ef4444"/><text x="682.0" y="172" font-family="monospace" font-size="15" font-weight="700" fill="#ffffff">emergency</text>
+<text x="40" y="236" font-family="monospace" font-size="16" fill="#f7e3b0">flashes + floaters</text><rect x="250" y="212" width="315.0" height="36" rx="10" fill="#fb923c"/><text x="577.0" y="236" font-family="monospace" font-size="15" font-weight="700" fill="#ffffff">urgent_soon</text>
+<text x="40" y="300" font-family="monospace" font-size="16" fill="#f7e3b0">red + light pain</text><rect x="250" y="276" width="315.0" height="36" rx="10" fill="#fb923c"/><text x="577.0" y="300" font-family="monospace" font-size="15" font-weight="700" fill="#ffffff">urgent_soon</text>
+<text x="40" y="364" font-family="monospace" font-size="16" fill="#f7e3b0">gradual blur 90d</text><rect x="250" y="340" width="210.0" height="36" rx="10" fill="#f5b301"/><text x="472.0" y="364" font-family="monospace" font-size="15" font-weight="700" fill="#ffffff">book_exam</text>
+<text x="40" y="428" font-family="monospace" font-size="16" fill="#f7e3b0">dryness + screens</text><rect x="250" y="404" width="105.0" height="36" rx="10" fill="#84cc16"/><text x="367.0" y="428" font-family="monospace" font-size="15" font-weight="700" fill="#ffffff">self_care_routine</text>
+<text x="40" y="478" font-family="monospace" font-size="13" fill="#c9a45c">Educational guide only — not a diagnosis. Sudden symptoms: seek urgent care now.</text>
+</svg>
